@@ -17,12 +17,12 @@ const {
 const myNotesRoute = express.Router();
 
 myNotesRoute
-  .route("/")
+  .route("/note")
   .post(noteValidationRules, validator, createSecretNote)
   .get(getAllSecretNote);
 
 myNotesRoute
-  .route("/:id")
+  .route("/note/:id")
   .put(noteValidationRules, validator, updateSecretNote)
   .delete(deleteSecretNote);
 

@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "client": "cd frontend && yarn dev",
+    "server": "cd backend && yarn start",
+    "dev": "concurrently \"yarn server\" \"yarn client\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

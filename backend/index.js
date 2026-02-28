@@ -14,14 +14,14 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173","https://ubiquitous-spoon-7j4rjv455963v7x-5173.app.github.dev"],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true,
   })
 );
 
 // routes
-app.use("/api/note", SecretNoteRoutes);
+app.use("/api", SecretNoteRoutes);
 app.use("/api", RegistrationRoutes);
 
 //  error-handling middleware
